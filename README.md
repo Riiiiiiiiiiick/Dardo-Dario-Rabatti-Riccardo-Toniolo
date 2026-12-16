@@ -10,20 +10,20 @@ Descrizioni esercitazioni
 
 Grid 
 6.1 Fractal
-	La griglia aumenta progressivamente la proporzione degli fr (1:2).
+La griglia aumenta progressivamente la proporzione degli fr (1:2).
 
 6.2 Swiss to Incunabola
-	La griglia parte dalle proporzioni proposte da Josef Müller-Brockmann per tornare alle proporzioni delle incunabola. 
+La griglia parte dalle proporzioni proposte da Josef Müller-Brockmann per tornare alle proporzioni delle incunabola. 
 
 6.3 Ikeda’s Razzle Dazzle 
-	la griglia contiene un’altra griglia nella quale le colonne aumentano moltiplicandosi per due ad ogni step. Ogni riga della griglia parent è animata con un delay.
+la griglia contiene un’altra griglia nella quale le colonne aumentano moltiplicandosi per due ad ogni step. Ogni riga della griglia parent è animata con un delay.
 
 6.4 Optical Chessboard
-	Partendo dal primo esercizio abbiamo costruito un’altro sistema di griglie parent and child in cui abbiamo moltiplicato specchiato le griglie child per ottenere una somiglianza con le opere di optical art.
+Partendo dal primo esercizio abbiamo costruito un’altro sistema di griglie parent and child in cui abbiamo moltiplicato specchiato le griglie child per ottenere una somiglianza con le opere di optical art.
 
 Type
 3.1 Time for Unica
-	L’esercizio mostra la rappresentazione sintetica di un orologio costruito a partire da una griglia.
+L’esercizio mostra la rappresentazione sintetica di un orologio costruito a partire da una griglia.
 
 3.2 Ghosts from the past
 	Ispirandoci allo specimen originale dell’Univers abbiamo realizzato una composizione tipografica, in griglia, contenente le iniziali di Unica ed Helvetica. Le celle della griglia sono animate modificando l’opacità del background per rivelare le lettere e i cambi di stile.
